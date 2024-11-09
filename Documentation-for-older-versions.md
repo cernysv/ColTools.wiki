@@ -1,4 +1,4 @@
-# ColTools Documentation
+# ColTools 0.1 Documentation
 ## Generators
 ### `RandomColor();`
 String, generates a random HEX color which is based on specified ranges.  
