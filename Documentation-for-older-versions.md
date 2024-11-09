@@ -3,7 +3,7 @@
 ### `RandomColor();`
 String, generates a random HEX color which is based on specified ranges.  
 Usage:  
-`RandomColor(string rR, string gR, string bR);`  
+`string color = RandomColor(string rR, string gR, string bR);`  
 rR is a string containing the red range, gR is a string containing the green range, bR is a string containing the blue range. Ranges format is `"0-255"`.  
 Output string:  
 `"#ffffff"`
@@ -11,7 +11,7 @@ Output string:
 ### `RandomColorPalette();`
 String, generates multiple HEX colors that are based on specified ranges.  
 Usage:  
-`RandomColorPalette(string rR, string gR, string bR, int cC);`  
+`string colorPalette = RandomColorPalette(string rR, string gR, string bR, int cC);`  
 rR is a string containing the red range, gR is a string containing the green range, bR is a string containing the blue range, cC is an int containing the color count. Ranges format is `"0-255"`.  
 Output string:  
 `"#ffffff,#ffffff,#ffffff"`
@@ -20,7 +20,7 @@ Output string:
 ### `HexToRgb();`
 String, converts a HEX color to an RGB color.  
 Usage:  
-`HexToRgb(string hC);`  
+`string rgbConverteColor = HexToRgb(string hC);`  
 hC is a string containing the HEX color.  
 Output string:  
 `"rgb(255, 255, 255)"`
@@ -28,7 +28,7 @@ Output string:
 ### `RgbToHex();`
 String, converts an RGB color to a HEX color.  
 Usage:  
-`RgbToHex(string rgbC);`  
+`string hexConvertedColor = RgbToHex(string rgbC);`  
 rgbC is a string containing the RGB color. RGB format is `rgb(255, 255, 255)`.  
 Output string:  
 `"#ffffff"`
@@ -36,7 +36,7 @@ Output string:
 ### `RgbToHsl();`
 String, converts an RGB color to an HSL color.  
 Usage:  
-`RgbToHsl(string rgbC);`  
+`string hslConvertedColor = RgbToHsl(string rgbC);`  
 rgbC is a string containing the RGB color. RGB format is `rgb(255, 255, 255)`.  
 Output string:  
 `"hsl(0, 0, 100)"`
@@ -44,7 +44,7 @@ Output string:
 ### `HslToRgb();`
 String, converts an HSL color to an RGB color.  
 Usage:  
-`HslToRgb(string hslC);`  
+`string rgbConvertedColor = HslToRgb(string hslC);`  
 hslC is a string containing the HSL color. HSL format is `hsl(0, 0, 100)`.  
 Output string:  
 `"rgb(255, 255, 255)"`
@@ -56,7 +56,7 @@ Output string:
 
 String, gets the shade of a HEX color.  
 Usage:  
-`GetColorShade(string hC);`  
+`string colorShade = GetColorShade(string hC);`  
 hC is a string containing the HEX color.  
 > [!NOTE]
 > If the shade isn't recognized, the return value is `"Color #ffffff doesn't match any shade"`.  
