@@ -18,12 +18,13 @@ F8 Invalid mode
 #### Modes:  
 hex, rgb, hsl, cmyk, hsv
 ### `MultipleRandomColors();`
-String, generates multiple random colors that are based on the specified range, amount and mode (format).  
+String[], generates multiple random colors that are based on the specified range, amount and mode (format).  
 Usage:  
-`string colors = MultipleRandomColors(string colorMin, string colorMax, string mode, int colorCount);`  
-colorMin is the minimum color, colorMax is the maximum color, mode is the color format.  
-Formats for both input and output are the same as for RandomColor() **BUT** output connects the colors like this: "color1,color2,color3,color4"  
-#### Errors: same as RandomColor()  
+`string[] colors = MultipleRandomColors(string colorMin, string colorMax, string mode, int colorCount);`  
+colorMin is the minimum color, colorMax is the maximum color, mode is the color format, colorCount is the color amount.  
+Input format: same as RandomColor()  
+Output format: string[] array which contains colors in the same formats RandomColor() would output  
+#### Errors: same as RandomColor() but outputted as the first component inside the array  
 #### Modes: same as RandomColor()  
 ## Converters
 ### `HexToHsl();`
