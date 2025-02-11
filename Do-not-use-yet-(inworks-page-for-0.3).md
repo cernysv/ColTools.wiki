@@ -14,9 +14,9 @@ If an invalid mode or color format is provided, it returns error codes:
 #### Modes  
 hex: Generates a color within the specified hex range (e.g., #RRGGBB format).  
 rgb: Generates a color within the specified RGB range (e.g., rgb(r, g, b) format).  
-hsl: Generates a color within the specified HSL range (e.g., hsl(h, s%, l%) format).  
-cmyk: Generates a color within the specified CMYK range (e.g., cmyk(c%, m%, y%, k%) format).  
-hsv: Generates a color within the specified HSV range (e.g., hsv(h, s%, v%) format).  
+hsl: Generates a color within the specified HSL range (e.g., hsl(h, s, l) format).  
+cmyk: Generates a color within the specified CMYK range (e.g., cmyk(c, m, y, k) format).  
+hsv: Generates a color within the specified HSV range (e.g., hsv(h, s, v) format).  
 #### Usage example  
 `string color = Generators.RandomColor("#000000", "#ffffff", "hex");`  
 ### MultipleRandomColors(string colorMin, string colorMax, string mode, int colorCount)  
@@ -31,11 +31,12 @@ If an invalid mode or color format is provided, it returns error codes:
 "E7" for an invalid color format or range.  
 "B2" for an invalid range (colorMin > colorMax).  
 "F8" for an unsupported color mode.  
-### Modes  
+#### Modes  
 hex: Generates a color within the specified hex range (e.g., #RRGGBB format).  
 rgb: Generates a color within the specified RGB range (e.g., rgb(r, g, b) format).  
-hsl: Generates a color within the specified HSL range (e.g., hsl(h, s%, l%) format).  
-cmyk: Generates a color within the specified CMYK range (e.g., cmyk(c%, m%, y%, k%) format).  
-hsv: Generates a color within the specified HSV range (e.g., hsv(h, s%, v%) format).  
-### Usage example  
-`string[] colors = Generators.MultipleRandomColor("#000000", "#ffffff", "hex", 4);`
+hsl: Generates a color within the specified HSL range (e.g., hsl(h, s, l) format).  
+cmyk: Generates a color within the specified CMYK range (e.g., cmyk(c, m, y, k) format).  
+hsv: Generates a color within the specified HSV range (e.g., hsv(h, s, v) format).  
+#### Usage example  
+`string[] colors = Generators.MultipleRandomColor("#000000", "#ffffff", "hex", 4);`  
+### 
