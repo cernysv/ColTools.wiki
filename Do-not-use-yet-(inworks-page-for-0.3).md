@@ -73,3 +73,53 @@ rgbColor: The RGB color for converting to HEX.
 #### Return value  
 The function returns a string representing the converted color.  
 #### Input format  
+rgb(255, 255, 255)  
+#### Usage example  
+`string color = Converters.RgbToHex("rgb(255, 255, 255)");`  
+### RgbToHsl(string rgbColor)  
+#### Parameters  
+rgbColor: The RGB color for converting to HSL.  
+#### Return value  
+The function returns a string representing the converted color.  
+#### Input format  
+rgb(255, 255, 255)  
+#### Usage example  
+`string color = Converters.RgbToHsl("rgb(255, 255, 255)");`  
+### HslToRgb(string hslColor)  
+#### Parameters  
+hslColor: The HSL color for converting to HSL.  
+#### Return value  
+The function returns a string representing the converted color.  
+#### Input format  
+hsl(0, 0, 0)  
+#### Usage example  
+`string color = Converters.HslToRgb("hsl(0, 0, 0)");`  
+## Other  
+### InvertColor(string color, string mode)  
+#### Parameters  
+color: The color to invert.  
+mode: The color mode (can be hex, rgb, hsl).  
+#### Return value  
+The function returns a string representing the inverted color.  
+If an invalid color mode is provided, the return value is "F8".  
+#### Modes  
+hex: Inverts a color in the HEX format (e.g., #RRGGBB format).  
+rgb: Inverts a color in the RGB format (e.g., rgb(r, g, b) format).  
+hsl: Inverts a color in the HSL format (e.g., hsl(h, s, l) format).  
+#### Usage example  
+`string color = Other.InvertColor("#000000", "hex");`  
+### GetColorShade(string color, string mode)  
+#### Parameters  
+color: The color to get the shade of.  
+mode: The color mode (can be hex, rgb).  
+#### Return value  
+The function returns a string representing the shade of the provided color.  
+Possible values are: "red", "green", "blue", "grayscale" (if not recognized).  
+If an invalid mode or color is provided, it returns error codes:   
+"F8" for an unsupported color mode.  
+"A3" for an invalid color (component > 255 | component < 0).  
+#### Modes  
+hex: Checks for the shade in the HEX format (e.g., #RRGGBB format).  
+rgb: Checks for the shade in the RGB format (e.g., rgb(r, g, b) format).  
+#### Usage example  
+`string color = Other.GetColorShade("#000000", "hex");`  
